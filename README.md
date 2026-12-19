@@ -26,6 +26,16 @@ Passionate about software development, backend engineering, and building practic
 
 ---
 
-<p align="center">
-  <i>Building • Learning • Improving</i>
-</p>
+###  GitHub Analytics
+
+<div align="center">
+
+<a href="https://github.com/dev-soham">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=dev-soham&show_icons=true&hide_border=true&theme=transparent" />
+</a>
+<a href="https://github.com/dev-soham">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dev-soham&layout=compact&hide_border=true&theme=transparent" />
+</a>
+
+</div>
+
