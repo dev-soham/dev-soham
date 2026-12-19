@@ -13,7 +13,7 @@
 
 ###  About Me
 
-Computer Science graduate pursuing an M.Sc. in Information Technology. Passionate about software development, backend engineering, and building practical applications.
+Passionate about software development, backend engineering, and building practical applications.
 
 ###  Tech Stack
 
